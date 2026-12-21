@@ -1364,11 +1364,11 @@ Mobile
 .timeline::before {
     content: "";
     position: absolute;
+    left: 4px;
     top: 0;
     bottom: 0;
-    left: 4px;
-    width: 1px;
-    background: rgba(255, 255, 255, 0.10);
+    width: 2px;
+    background: #cbd5e1;
 }
 
 .timeline-item {
@@ -1383,13 +1383,13 @@ Mobile
 
 .timeline-dot {
     position: absolute;
-    top: 5px;
     left: 0;
+    top: 5px;
     width: 10px;
     height: 10px;
-    border: 2px solid #9ea6b6;
     border-radius: 50%;
     background: #6e7687;
+    border: 2px solid #9ea6b6;
 }
 
 .timeline-date {
