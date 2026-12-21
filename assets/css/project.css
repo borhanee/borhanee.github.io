@@ -80,6 +80,7 @@
 }
 
 
+
 .project-source-btn{
     display:inline-flex;
     align-items:center;
@@ -88,8 +89,8 @@
     height:50px;
     padding:0 18px !important;
     border-radius:10px;
-    background:#1b2435;
-    border:1px solid rgba(15,23,42,.08);
+    background:#22c7f3;
+    border:1px solid #22c7f3;
     color:#000000;
     text-decoration:none;
     font-weight:600;
@@ -103,7 +104,8 @@
 }
 
 .project-source-btn:hover{
-    background:#22c7f3;
+    background:#0ea5e9;
+    border-color:#0ea5e9;
     color:#000000;
     transform:translateY(-3px);
 }
