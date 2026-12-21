@@ -10,11 +10,11 @@
     flex-wrap:wrap;
     margin-bottom:28px;
     font-size:.92rem;
-    color:#8d97aa;
+    color:#64748b;
 }
 
 .breadcrumb a{
-    color:#8d97aa;
+    color:#64748b;
     text-decoration:none;
     transition:var(--transition);
 }
@@ -24,7 +24,7 @@
 }
 
 .breadcrumb span:last-child{
-    color:#ffffff;
+    color:#0f172a;
     font-weight:500;
 }
 
@@ -36,7 +36,7 @@
 
 .project-header h1{
     margin:0;
-    color:#ffffff;
+    color:#0f172a;
     font-size:3rem;
     font-weight:700;
     line-height:1.18;
@@ -51,7 +51,7 @@
     width:100%;
     display:block;
     border-radius:2px;
-    border:1px solid rgba(255,255,255,.08);
+    border:1px solid rgba(15,23,42,.08);
     box-shadow:0 12px 40px rgba(0,0,0,.28);
 }
 
@@ -62,7 +62,7 @@
 
 .project-content p{
     margin:0 0 28px;
-    color:#d7deea !important;
+    color:#475569 !important;
     opacity:1 !important;
     font-size:1.1rem;
     line-height:2;
@@ -87,8 +87,8 @@
     padding:0 18px !important;
     border-radius:10px;
     background:#1b2435;
-    border:1px solid rgba(255,255,255,.08);
-    color:#ffffff;
+    border:1px solid rgba(15,23,42,.08);
+    color:#0f172a;
     text-decoration:none;
     font-weight:600;
     font-size:.95rem;
@@ -97,7 +97,7 @@
 
 .project-source-btn:hover{
     background:#22c7f3;
-    color:#fff;
+    color:#0f172a;
     transform:translateY(-3px);
 }
 
