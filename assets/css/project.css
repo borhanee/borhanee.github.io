@@ -1,3 +1,4 @@
+
 .project-page{
     padding-top:160px;
     padding-bottom:90px;
@@ -86,23 +87,25 @@
     height:50px;
     padding:0 18px !important;
     border-radius:10px;
-    background:#1b2435;
-    border:1px solid rgba(15,23,42,.08);
-    color:#0f172a;
+    background:#2563eb;
+    border:1px solid #2563eb;
+    color:#ffffff;
     text-decoration:none;
     font-weight:600;
     font-size:.95rem;
     transition:var(--transition);
 }
 
-.project-source-btn:hover{
-    background:#22c7f3;
-    color:#0f172a;
-    transform:translateY(-3px);
-}
-
 .project-source-btn i{
     font-size:1rem;
+    color:#ffffff;
+}
+
+.project-source-btn:hover{
+    background:#1d4ed8;
+    border-color:#1d4ed8;
+    color:#ffffff;
+    transform:translateY(-3px);
 }
 
 @media (max-width:768px){
